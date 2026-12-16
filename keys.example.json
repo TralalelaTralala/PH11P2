@@ -1,0 +1,5 @@
+{
+  "OWM_KEY": "ваш_ключ_openweathermap",
+  "NEWS_KEY": "ваш_ключ_newsapi",
+  "ALPHA_KEY": "ваш_ключ_alpha_vantage"
+}
